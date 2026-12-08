@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facture de Paiement</title>
+    <!-- Liaison directe avec le fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="facture-container">
+        <!-- Bouton d'impression (masqué lors de l'impression/PDF) -->
+        <div class="actions no-print">
+            <button onclick="window.print()">Imprimer / Enregistrer en PDF</button>
+        </div>
+
+        <!-- En-tête de la facture -->
+        <header class="facture-header">
+            <div class="entreprise-info">
+                <h1>NOM DE VOTRE ENTREPRISE</h1>
+                <p>123 Avenue de l'Indépendance</p>
+                <p>101 Antananarivo, Madagascar</p>
+                <p>Tél : +261 34 00 000 00</p>
+                <p>Email : contact@entreprise.mg</p>
+                <p>NIF : 0000000000 | STAT : 00000 00 0000 0 00000</p>
+            </div>
+            <div class="facture-titre">
+                <h2>FACTURE</h2>
+                <p><strong>N° de facture :</strong> FAC-2026-001</p>
+                <p><strong>Date d'émission :</strong> 08/12/2026</p>
+                <p><strong>Date d'échéance :</strong> 22/12/2026</p>
+                <span class="statut-badge">EN ATTENTE</span>
+            </div>
+        </header>
+
+        <!-- Informations du client -->
+        <section class="client-section">
+            <div class="client-box">
+                <h3>Facturé à :</h3>
+                <p><strong>Nom du Client / Société</strong></p>
+                <p>Adresse du client, Quartier</p>
+                <p>Ville, Code Postal</p>
+                <p>Tél : +261 32 00 000 00</p>
+                <p>Email : client@email.com</p>
+            </div>
+        </section>
+
+        <!-- Tableau des produits / prestations -->
+        <table class="facture-table">
+            <thead>
+                <tr>
+                    <th>Description</th>
+                    <th class="text-center">Quantité</th>
+                    <th class="text-right">Prix Unitaire</th>
+                    <th class="text-right">Total HT</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <strong>Création de site web vitrine</strong><br>
+                        <small>Design responsive, intégration HTML/CSS et mise en ligne</small>
+                    </td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">1 500 000 Ar</td>
+                    <td class="text-right">1 500 000 Ar</td>
+                </tr>
+                <tr>
+                    <td>
+                        <strong>Hébergement & Nom de domaine (1 an)</strong><br>
+                        <small>Certificat SSL inclus</small>
+                    </td>
+                    <td class="text-center">1</td>
+                    <td class="text-right">250 000 Ar</td>
+                    <td class="text-right">250 000 Ar</td>
+                </tr>
+                <tr>
+                    <td>
+                        <strong>Maintenance mensuelle</strong><br>
+                        <small>Mises à jour de sécurité et sauvegardes</small>
+                    </td>
+                    <td class="text-center">2</td>
+                    <td class="text-right">100 000 Ar</td>
+                    <td class="text-right">200 000 Ar</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Calcul des totaux -->
+        <section class="totaux-section">
+            <div class="totaux-box">
+                <div class="ligne-total">
+                    <span>Total HT :</span>
+                    <span>1 950 000 Ar</span>
+                </div>
+                <div class="ligne-total">
+                    <span>TVA (20%) :</span>
+                    <span>390 000 Ar</span>
+                </div>
+                <div class="ligne-total grand-total">
+                    <span>TOTAL TTC :</span>
+                    <span>2 340 000 Ar</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conditions de paiement et pied de page -->
+        <footer class="facture-footer">
+            <div class="paiement-infos">
+                <h4>Modalités de paiement :</h4>
+                <p>Paiement par virement bancaire ou Mobile Money sous 14 jours.</p>
+                <p><strong>Banque :</strong> BNI / BOA / BFV — <strong>IBAN / RIB :</strong> 00000 00000 00000000000 00</p>
+                <p><strong>Mobile Money (MVola / Orange Money) :</strong> 034 00 000 00 (Nom du titulaire)</p>
+            </div>
+            <div class="merci-note">
+                <p>Merci pour votre confiance !</p>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
